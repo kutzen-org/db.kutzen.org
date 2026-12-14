@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kutzen-db-index",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "db.kutzen.org/",
+      "zone_name": "kutzen.org"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "DB_BUCKET",
+      "bucket_name": "kutzen-db"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
